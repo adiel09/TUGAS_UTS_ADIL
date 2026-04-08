@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f2f2f2;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-weight: bold;
+    font-size: 18px;
+    z-index: 10000;
+}
+
+.container {
+    display: flex;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    background: #ffffff;
+    padding: 20px;
+    z-index: 1000;
+    position: fixed;
+    width: 20%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sidebar ul  {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 50px;
+    justify-content: center;
+}
+.sidebar ul li {
+    
+    margin-bottom: 15px;
+    align-items: center;
+    justify-content: center;
+}
+.sidebar ul li a {
+    text-decoration: none;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+.sidebar ul li a:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 20px;
+    width: 100%;
+    height: auto;
+}
+.content .kegiatan{
+    background: #ffffff;
+    padding: 20px;
+    width: 75%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 23%;
+    top: 80px;
+}
+.content .kegiatan h3{
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translateX(-50%) translateY(-50%);
+}
+.content .kegiatan .bungkus{
+    width: 80%;
+    height: auto;
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.content .tambah-kegiatan{
+    background: #ffffff;
+    padding: 20px;
+    width: 75%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 23%;
+    top: 700px;
+    row-gap: 20px;
+}
+.content .tambah-tugas{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.content .tambah-tugas h3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    top: 10%;
+    transform: translateX(-50%) translateY(-50%);
+
+}
+.content form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 40px;
+}
+.content .tambah-kegiatan h3{
+    display: flex;
+    position: absolute;
+    left: 50%;
+    top: 50px;
+    transform: translateX(-50%) translateY(-50%);
+}
+.content .tambah-kegiatan form{
+    display: flex;
+    flex-direction: column;
+    row-gap: 70px;
+
+}
+.content .tambah-tugas{
+    background: #ffffff;
+    padding: 20px;
+    width: 75%;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 23%;
+    top: 1320px;
+}
+.content form input{
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.content form button{
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #ffffff;
+    color: rgb(0, 0, 0);
+}
+.content form button:hover{
+    padding: 10px;
+    width: 300px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background: #4a90e2;
+    color: white;
+}
+.content .bungkus{
+    display: flex;
+}
+.content table{
+    border: 0.5px solid #000000;
+    background-color: #4a90e2;
+   
+}
+
+.content table th, .content table td{
+    border: 0.5px solid #000000;
+    padding: 10px;
+    text-align: left;
+}
+.content .bungkus .kegiatan-list{
+    display: flex;
+    position: absolute;
+    left: 3%;
+    top: 20%;
+
+}
+.content .bungkus .tugas-list{
+    display: flex;
+    position: absolute;
+    left: 50%;
+    top: 20%;
+
+}
+
+
+.anggota{
+    background: #ffffff;
+    padding: 20px;
+    width: 75%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 23%;
+    top: 1950px;
+    border: 2px solid #ffffff;
+    z-index: 10000000;
+  
+}   
+
+.anggota1{
+    background: #ffffff;
+    padding: 20px;
+    width: 75%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 23%;
+    top: 2600px;
+    border: 2px solid #ffffff;
+    z-index: 10000000;
+}
+
+/* ===== Bagian Tambah Anggota ===== */
+.anggota, .anggota1 {
+    background-color: #f9f9f9;
+    padding: 20px 30px;
+    margin: 20px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    font-family: Arial, sans-serif;
+}
+
+.anggota h2, .anggota1 h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.anggota form, .anggota1 form {
+    display: flex;
+    flex-direction: column;
+}
+
+.anggota label, .anggota1 label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.anggota input[type="text"],
+.anggota select,
+.anggota1 input[type="text"],
+.anggota1 select {
+    padding: 10px 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.anggota input[type="text"]:focus,
+.anggota select:focus,
+.anggota1 input[type="text"]:focus,
+.anggota1 select:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.anggota button,
+.anggota1 button {
+    padding: 12px;
+    background-color: #4CAF50;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.anggota button:hover,
+.anggota1 button:hover {
+    background-color: #45a049;
+}
+
+/* Tabel Daftar Anggota */
+.anggota1 table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.anggota1 table th,
+.anggota1 table td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.anggota1 table th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.anggota1 table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
